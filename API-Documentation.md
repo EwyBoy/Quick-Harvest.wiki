@@ -1,6 +1,7 @@
 # API guide
 
 * [How to register a harvester](#how-to-register-a-harvester)
+* [Creating a custom harvester](#creating-a-custom-harvester)
 
 ## How to register a harvester
 
